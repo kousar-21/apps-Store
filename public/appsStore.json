@@ -1,0 +1,291 @@
+[
+    {
+      "id": "app001",
+      "name": "Knowledge Hero",
+      "developer": "Knowledge Hero Ltd.",
+      "thumbnail": "https://i.ibb.co.com/YBjY6R3c/download-1.jpg",
+      "banner": "https://i.ibb.co.com/dwN9M32r/download-1.jpg",
+      "downloads": 3500000,
+      "year": 2025,
+      "category": "Education",
+      "rating": 4.8,
+      "description": "Programming Hero is a fun and interactive way to learn programming. Whether you're a beginner or looking to brush up your skills, this app makes learning to code exciting and practical.",
+      "features": [
+        "Interactive coding lessons",
+        "Real-world projects",
+        "Gamified learning experience"
+      ],
+      "reviews": [
+        {
+          "user": "coder_nadia",
+          "rating": 5,
+          "comment": "Best app for beginners! The lessons are super easy to follow and engaging."
+        }
+      ]
+    },
+    {
+      "id": "app002",
+      "name": "Mindful Daily",
+      "developer": "ZenWellness Co.",
+      "thumbnail": "https://i.ibb.co.com/gbD8rJJX/download.jpg",
+      "banner": "https://i.ibb.co.com/Rkv2MxkN/images.jpg",
+      "downloads": 1200000,
+      "year": 2024,
+      "category": "Health",
+      "rating": 4.6,
+      "description": "Mindful Daily helps you reduce stress and anxiety through guided meditation and breathing exercises.",
+      "features": [
+        "Daily mindfulness reminders",
+        "Guided meditations",
+        "Progress tracking"
+      ],
+      "reviews": [
+        {
+          "user": "zen_mike",
+          "rating": 5,
+          "comment": "Great for managing my daily stress. Simple and effective."
+        }
+      ]
+    },
+    {
+      "id": "app003",
+      "name": "Task Ninja",
+      "developer": "Boost Productivity Ltd.",
+      "thumbnail": "https://i.ibb.co.com/TMcp6HtN/taskninja.jpg",
+      "banner": "https://i.ibb.co.com/Z6yj6kxN/Pink-Blossoms-white.png",
+      "downloads": 2400000,
+      "year": 2025,
+      "category": "Productivity",
+      "rating": 4.7,
+      "description": "Task Ninja is a productivity app that helps you manage your tasks with ease and clarity.",
+      "features": [
+        "To-do lists with reminders",
+        "Focus mode",
+        "Cloud sync across devices"
+      ],
+      "reviews": [
+        {
+          "user": "busybee23",
+          "rating": 4,
+          "comment": "Very helpful for keeping track of my goals. Would love dark mode support!"
+        }
+      ]
+    },
+    {
+      "id": "app004",
+      "name": "Galaxy Invaders",
+      "developer": "SkyTech Studios",
+      "thumbnail": "https://i.ibb.co.com/MkNpLwy7/galaxsy.jpg",
+      "banner": "https://i.ibb.co.com/Hpt5ZCMb/galaxy.jpg",
+      "downloads": 800000,
+      "year": 2023,
+      "category": "Gaming",
+      "rating": 4.5,
+      "description": "A retro space shooter game packed with action, upgrades, and stunning visuals.",
+      "features": [
+        "Arcade-style space battles",
+        "Custom ship upgrades",
+        "Leaderboard and multiplayer"
+      ],
+      "reviews": [
+        {
+          "user": "retro_gamer",
+          "rating": 5,
+          "comment": "Takes me back to the classic arcade days. So much fun!"
+        }
+      ]
+    },
+    {
+      "id": "app005",
+      "name": "FitTrack Pro",
+      "developer": "FitApps Inc.",
+      "thumbnail": "https://i.ibb.co.com/RG2whNJm/fittrack.jpg",
+      "banner": "https://i.ibb.co.com/Vctnpw0v/fit-2.jpg",
+      "downloads": 2000000,
+      "year": 2025,
+      "category": "Health",
+      "rating": 4.4,
+      "description": "Track your fitness journey with FitTrack Pro — monitor workouts, calories, and more.",
+      "features": [
+        "Step and workout tracker",
+        "Meal logging",
+        "Health insights dashboard"
+      ],
+      "reviews": [
+        {
+          "user": "gymrat101",
+          "rating": 4,
+          "comment": "Solid app for fitness tracking. Needs better Apple Watch integration."
+        }
+      ]
+    },
+    {
+      "id": "app006",
+      "name": "WordWhiz",
+      "developer": "EduFun Games",
+      "thumbnail": "https://i.ibb.co.com/hJfgmV0n/edufan-1.jpg",
+      "banner": "https://i.ibb.co.com/jZ5cjZGT/edufan.jpg",
+      "downloads": 950000,
+      "year": 2015,
+      "category": "Education",
+      "rating": 4.3,
+      "description": "Boost your vocabulary with WordWhiz, a fun and challenging word game.",
+      "features": [
+        "Daily word challenges",
+        "Multiplayer mode",
+        "Word quizzes and trivia"
+      ],
+      "reviews": [
+        {
+          "user": "booknerd",
+          "rating": 5,
+          "comment": "Perfect blend of fun and learning. Great for all ages."
+        }
+      ]
+    },
+    {
+      "id": "app007",
+      "name": "Smart Budget",
+      "developer": "Finance Flow",
+      "thumbnail": "https://i.ibb.co.com/VW2fkts0/budget.jpg",
+      "banner": "https://i.ibb.co.com/1tgg9PsR/budget.png",
+      "downloads": 1800000,
+      "year": 2022,
+      "category": "Productivity",
+      "rating": 4.6,
+      "description": "Take control of your finances with Smart Budget — simple, secure, and powerful budgeting tools.",
+      "features": [
+        "Track income and expenses",
+        "Set budget goals",
+        "Insights and savings suggestions"
+      ],
+      "reviews": [
+        {
+          "user": "moneywise_lee",
+          "rating": 5,
+          "comment": "Helped me save $500 in two months. Intuitive UI and great analytics!"
+        }
+      ]
+    },
+    {
+      "id": "app008",
+      "name": "Chess Masters",
+      "developer": "BoardKing Studios",
+      "thumbnail": "https://i.ibb.co.com/qFs2QhQs/cheess.jpg",
+      "banner": "https://i.ibb.co.com/gbkCwtLR/chess.jpg",
+      "downloads": 1100000,
+      "year": 2021,
+      "category": "Gaming",
+      "rating": 4.7,
+      "description": "Master the game of kings! Challenge AI or players worldwide in Chess Masters.",
+      "features": [
+        "Online multiplayer",
+        "Puzzles and tutorials",
+        "Multiple difficulty levels"
+      ],
+      "reviews": [
+        {
+          "user": "bishop_attack",
+          "rating": 4,
+          "comment": "Very polished chess app with nice tutorials."
+        }
+      ]
+    },
+    {
+      "id": "app009",
+      "name": "FocusFlow",
+      "developer": "NeuroBoost Ltd.",
+      "thumbnail": "https://i.ibb.co.com/5h7dWs16/focus.jpg",
+      "banner": "https://i.ibb.co.com/zVZhq4bk/focus.jpg",
+      "downloads": 650000,
+      "year": 2022,
+      "category": "Productivity",
+      "rating": 4.2,
+      "description": "Enhance your concentration with FocusFlow — a Pomodoro-based timer with ambient sounds.",
+      "features": [
+        "Pomodoro technique timer",
+        "White noise and ambient sounds",
+        "Productivity stats"
+      ],
+      "reviews": [
+        {
+          "user": "focus_fan",
+          "rating": 5,
+          "comment": "Keeps me focused during study sessions. Love the soundscapes!"
+        }
+      ]
+    },
+    {
+      "id": "app010",
+      "name": "Anatomy Atlas",
+      "developer": "MediEduTech",
+      "thumbnail": "https://i.ibb.co.com/PvT34ZJB/atlast.jpg",
+      "banner": "https://i.ibb.co.com/Rp0QL0Qc/atlast.jpg",
+      "downloads": 400000,
+      "year": 2023,
+      "category": "Education",
+      "rating": 4.9,
+      "description": "Explore the human body in 3D with detailed anatomical models and medical terms.",
+      "features": [
+        "3D models",
+        "Searchable anatomy glossary",
+        "Medical student-friendly"
+      ],
+      "reviews": [
+        {
+          "user": "medlife99",
+          "rating": 5,
+          "comment": "Best anatomy learning tool out there. Worth every penny!"
+        }
+      ]
+    },
+    {
+      "id": "app011",
+      "name": "Health Coach",
+      "developer": "MindBodySoft",
+      "thumbnail": "https://i.ibb.co.com/3yYpjPBt/wellness.png",
+      "banner": "https://i.ibb.co.com/zWJRG3wQ/wellness.jpg",
+      "downloads": 700000,
+      "year": 2025,
+      "category": "Health",
+      "rating": 4.5,
+      "description": "Your all-in-one wellness companion offering diet plans, meditation, and activity goals.",
+      "features": [
+        "Custom diet plans",
+        "Mindfulness tracker",
+        "Daily wellness goals"
+      ],
+      "reviews": [
+        {
+          "user": "healthy_living",
+          "rating": 4,
+          "comment": "Nice holistic approach. Interface could be improved."
+        }
+      ]
+    },
+    {
+      "id": "app012",
+      "name": "Puzzle Mania",
+      "developer": "GameBurst Studios",
+      "thumbnail": "https://i.ibb.co.com/FL6cfn3T/puzzle.png",
+      "banner": "https://i.ibb.co.com/gMtS1gPr/puzzleman.jpg",
+      "downloads": 1500000,
+      "year": 2025,
+      "category": "Gaming",
+      "rating": 4.6,
+      "description": "Solve addictive logic puzzles and brain teasers in Puzzle Mania.",
+      "features": [
+        "Hundreds of puzzles",
+        "Daily brain challenges",
+        "Hints and difficulty levels"
+      ],
+      "reviews": [
+        {
+          "user": "puzzlelover",
+          "rating": 5,
+          "comment": "Super addictive and smartly designed. Love it!"
+        }
+      ]
+    }
+  ]
+  
